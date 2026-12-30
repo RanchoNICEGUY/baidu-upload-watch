@@ -3,3 +3,6 @@
 *.log.err
 baidu_ui_dump.txt
 .DS_Store
+__pycache__/
+*.pyc
+*.scpt
